@@ -1,0 +1,7 @@
+{
+  "name": "ATMANE ZARKAOUI – English Master Challenge",
+  "description": "An interactive, AI-powered English learning application featuring 10 progressive levels, real-life scenarios, and dynamic grammar exercises tailored for students from beginner to advanced.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
